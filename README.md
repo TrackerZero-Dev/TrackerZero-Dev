@@ -8,8 +8,8 @@ Web Developer & B.S. Information Technology undergraduate (**Class of 2027**) fr
 
 - **Profile Pulse** — 3-tool AniList customization suite with live SVG hit counters, Markdown Studio, and AniWrapped summary cards · [Repo](https://github.com/TrackerZero-Dev/Profile-Pulse) · [Live](https://profile-pulse.vercel.app)
 - **SSC Companion** — 3-tool *Subway Surfers City* toolkit featuring CPM & RPPM calculators, upgrade/Lua planners, and custom combo cards · [Repo](https://github.com/TrackerZero-Dev/ssc-companion) · [Live](https://ssc-companion.vercel.app)
-- **Retro Arcade Board** — 8 classic retro arcade and board games powered by modular TypeScript game state engines · [Repo](https://github.com/TrackerZero-Dev/Retro-Arcade-Board)
-- **Sketchbook Portfolio** — Interactive hand-drawn developer portfolio featuring 4 paper themes, seeded SVG geometry, and fountain-pen ink drawing · [Profile](https://trackerzero-dev.vercel.app/)
+- **Retro Arcade Board** — 8 classic retro arcade and board games powered by modular TypeScript game state engines · [Repo](https://github.com/TrackerZero-Dev/Retro-Arcade-Board) · [Live](https://retro-arcade-board.vercel.app/)
+- **Sketchbook Portfolio** — Interactive hand-drawn developer portfolio featuring 4 paper themes, seeded SVG geometry, and fountain-pen ink drawing · [Repo](https://github.com/TrackerZero-Dev/sketchbook-developer-portfolio) · [Live](https://trackerzero-dev.vercel.app/)
 
 ---
 
@@ -26,4 +26,3 @@ Web Developer & B.S. Information Technology undergraduate (**Class of 2027**) fr
 
 - **Open to:** Summer 2027 Internships, Junior Web Dev Roles & Collaborations
 - **Email:** [azeemmughalking786@gmail.com](mailto:azeemmughalking786@gmail.com)
-- **GitHub:** [github.com/TrackerZero-Dev](https://github.com/TrackerZero-Dev)
